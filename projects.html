@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Projects — Harshith B R</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+<link rel="stylesheet" href="style.css" />
+
+<style>
+  .project-detailed .left img {
+      width: 100%;
+      max-width: 320px;
+      height: auto;
+      border-radius: 12px;
+      object-fit: cover;
+  }
+
+  .project-detailed {
+      display: grid;
+      grid-template-columns: 320px auto;
+      gap: 1.5rem;
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+      align-items: start;
+  }
+
+  .project-detailed .right p,
+  .project-detailed .right ul li {
+      text-align: justify;
+      font-size: 1.05rem;
+      line-height: 1.7;
+  }
+
+  @media(max-width: 800px) {
+      .project-detailed {
+          grid-template-columns: 1fr;
+          text-align: center;
+      }
+      .project-detailed .left img {
+          margin: 0 auto;
+      }
+      .project-detailed .right p,
+      .project-detailed .right ul li {
+          text-align: left;
+      }
+  }
+</style>
+
+</head>
+<body><br><br>
+
+<header class="nav-wrap">
+  <nav class="nav container">
+    <a href="index.html" class="logo">Harshith <span>B R</span></a>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" class="nav-link">Home</a></li>
+      <li><a href="about.html" class="nav-link">About</a></li>
+      <li><a href="projects.html" class="nav-link active">Projects</a></li>
+      <li><a href="experience.html" class="nav-link">Experience</a></li>
+      <li><a href="resume.html" class="nav-link">Resume</a></li>
+      <li><a href="contact.html" class="nav-link">Contact</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <button id="themeToggle" class="btn icon-btn"><i class="fa-solid fa-moon"></i></button>
+      <a class="btn primary" href="assets/resume/Harshith_B_R_Resume.pdf" download>Download Resume</a>
+      <button class="burger" id="burger"><span></span></button>
+    </div>
+
+  </nav>
+</header>
+
+<main class="container">
+  <section class="section">
+    <h2 class="section-title">All Projects</h2><br>
+    <div class="projects-list">
+
+      <!-- PROJECT 1 -->
+      <article id="project1" class="project-detailed glass">
+        <div class="left">
+          <img src="assets/images/project1.png" alt="Intruder Detection" />
+        </div>
+
+        <div class="right">
+          <h3>Autonomous Intruder Detection &amp; Tracking System</h3>
+
+          <p>
+            A fully automated surveillance system capable of detecting and tracking intruders using low-cost IoT hardware.
+            The system leverages an ESP32 microcontroller paired with a PIR sensor to detect motion instantly. Once motion is detected,
+            the camera stream is processed using OpenCV algorithms to identify faces or intruder movement in real-time.
+            This project is designed for smart home security, restricted zones, and industrial surveillance where automation and
+            low-latency detection are critical.
+          </p>
+
+          <p class="tech"><strong>Tech Stack:</strong> Python | OpenCV | ESP32 | IoT</p>
+
+          <ul>
+            <li>Built a real-time detection pipeline using OpenCV for face and intruder tracking.</li>
+            <li>Integrated ESP32 + PIR sensors to trigger high-speed detection and reduce false alarms.</li>
+            <li>Optimized frame processing using edge computing to reduce network latency.</li>
+            <li>Designed to operate in low-light and variable environmental conditions.</li>
+            <li>Provides automated alerting and movement tracking without human intervention.</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- PROJECT 2 -->
+      <article id="project2" class="project-detailed glass">
+        <div class="left">
+          <img src="assets/images/project2.png" alt="Library Management" />
+        </div>
+
+        <div class="right">
+          <h3>Library Management System</h3>
+
+          <p>
+            A robust backend-driven system developed to automate and simplify all core library operations.
+            The system manages book inventories, membership records, issuing/returning activities, and fine calculations.
+            Implemented using Java and JDBC, it ensures data integrity through transactions and prevents unauthorized or duplicate entries.
+            This project demonstrates strong understanding of backend architecture, database design, and enterprise-style workflows.
+          </p>
+
+          <p class="tech"><strong>Tech Stack:</strong> Java | JDBC | MySQL</p>
+
+          <ul>
+            <li>Developed CRUD modules for managing books, members, and transaction logs.</li>
+            <li>Implemented issuing/return logic with date validation and fine calculation.</li>
+            <li>Used JDBC with prepared statements to prevent SQL injection & improve performance.</li>
+            <li>Optimized relational schema for fast lookups and minimized redundancy.</li>
+            <li>Designed admin-only features for secure access control and system stability.</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- PROJECT 3 -->
+      <article id="project3" class="project-detailed glass">
+        <div class="left">
+          <img src="assets/images/project3.png" alt="CI/CD Project" />
+        </div>
+
+        <div class="right">
+          <h3>CI/CD Pipeline Automation</h3>
+
+          <p>
+            A complete CI/CD automation system designed to streamline the development workflow through Jenkins pipelines,
+            Docker containerization, and Kubernetes deployments. The system automatically builds, tests, packages, and deploys
+            applications whenever changes are pushed to the repository. This project demonstrates enterprise-level DevOps skills
+            and deep understanding of automation, scalability, and container orchestration.
+          </p>
+
+          <p class="tech"><strong>Tech Stack:</strong> Jenkins | Docker | Kubernetes</p>
+
+          <ul>
+            <li>Created fully automated Jenkins pipelines for build → test → deploy stages.</li>
+            <li>Dockerized applications for consistent runtime across all environments.</li>
+            <li>Implemented Kubernetes deployments with rolling updates & health probes.</li>
+            <li>Integrated Git webhooks for event-driven automation.</li>
+            <li>Reduced deployment time and improved system reliability with zero manual steps.</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- SMALL PROJECTS -->
+      <div class="more-projects">
+        <div class="small-card glass"><h4>Balloon Popper Game</h4><p>Python</p></div><br>
+        <div class="small-card glass"><h4>Car Racing Game</h4><p>Python / Pygame</p></div><br>
+        <div class="small-card glass"><h4>Archery Shooter</h4><p>JavaScript / Canvas</p></div><br>
+        <div class="small-card glass"><h4>Toll Collection System</h4><p>Java</p></div>
+      </div>
+
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <p>© <span id="year3"></span> Harshith B R. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

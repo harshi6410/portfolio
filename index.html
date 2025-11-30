@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Harshith B R — Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<!-- Fixed Navbar -->
+<header class="nav-wrap">
+  <nav class="nav container">
+    <a href="index.html" class="logo">Harshith <span>B R</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" data-target="home" class="nav-link active">Home</a></li>
+      <li><a href="about.html" data-target="about" class="nav-link">About</a></li>
+      <li><a href="projects.html" data-target="projects" class="nav-link">Projects</a></li>
+      <li><a href="experience.html" data-target="experience" class="nav-link">Experience</a></li>
+      <li><a href="resume.html" data-target="resume" class="nav-link">Resume</a></li>
+      <li><a href="contact.html" data-target="contact" class="nav-link">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button id="themeToggle" class="btn icon-btn" aria-label="Toggle theme"><i class="fa-solid fa-moon"></i></button>
+      <a class="btn primary" href="assets/resume/Harshith_B_R_Resume.pdf" download>Download Resume</a>
+      <button class="burger" id="burger" aria-label="Open menu"><span></span></button>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section id="home" class="hero container">
+    <div class="hero-left glass">
+      <h1 class="name">Harshith <span>B R</span></h1>
+      <p class="tagline">Building Creative &amp; Scalable Digital Experiences</p>
+      <h2 class="role">I'm a <span id="typed-role" class="typed">Java Full Stack Developer</span></h2>
+      <p class="summary" style="text-align: justify;">
+        I am a passionate Java Full Stack Developer and DevOps enthusiast with hands-on experience developing backend systems,
+        real-time applications, and deployment automation. I learned core development skills at JSpiders, completed an internship
+        as an AI-DevOps Engineer through the WIINER Program, and enjoy building real-time projects that solve practical problems.
+      </p><br>
+      <div class="hero-cta">
+        <a href="projects.html" class="btn outline">View Projects</a>
+        <a href="contact.html" class="btn primary">Hire Me</a>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="profile-glass glass">
+        <!-- Placeholder image -->
+        <img src="assets/images/profile-placeholder.png" alt="Harshith B R" />
+        <div class="socials">
+          <a href="https://github.com/harshi6410" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="https://linkedin.com/in/harshith-b-r-949a47255" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+          <a href="mailto:harshithbr48@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+        </div>
+      </div><br>
+      <div class="stats glass">
+        <div><strong>Experience </strong><span>2+ yrs</span></div>
+        <div><strong>Projects </strong><span>7+</span></div>
+        <div><strong>CGPA </strong><span>9.3</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Preview -->
+  <section id="skills-preview" class="container section">
+    <h3 class="section-title">Core Skills</h3><br>
+    <div class="skills-grid">
+      <div class="skill-card glass">
+        <i class="fa-brands fa-js-square skill-icon"></i>
+        <h4>Frontend</h4>
+        <p>HTML, CSS, JavaScript, React.js, Bootstrap</p>
+      </div><br>
+      <div class="skill-card glass">
+        <i class="fa-brands fa-java skill-icon"></i>
+        <h4>Backend</h4>
+        <p>Java, Spring Boot, REST APIs</p>
+      </div><br>
+      <div class="skill-card glass">
+        <i class="fa-solid fa-database skill-icon"></i>
+        <h4>Database</h4>
+        <p>MySQL, SQL, MongoDB</p>
+      </div><br>
+      <div class="skill-card glass">
+        <i class="fa-solid fa-cogs skill-icon"></i>
+        <h4>DevOps</h4>
+        <p>Docker, Kubernetes, Jenkins, Git</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Projects -->
+  <section id="projects" class="container section">
+    <h3 class="section-title">Featured Projects</h3><br>
+    <div class="projects-grid">
+      <!-- Project card template -->
+      <article class="project-card glass">
+        <div class="project-media"> <img src="assets/images/project1.png" alt="Project 1" /> </div>
+        <div class="project-body">
+          <h4>Autonomous Intruder Detection &amp; Tracking System</h4>
+          <p style="text-align: justify;">Real-time IoT surveillance with ESP32, PIR, and OpenCV face detection.</p>
+          <p class="tech">Python | OpenCV | ESP32 | IoT</p><br>
+          <a href="projects.html#project1" class="btn outline">View Details</a>
+        </div>
+      </article>
+
+      <article class="project-card glass">
+        <div class="project-media"> <img src="assets/images/project2.png" alt="Project 2" /> </div>
+        <div class="project-body">
+          <h4>Library Management System</h4>
+          <p style="text-align: justify;">Java backend project to manage books, members and transactions with CRUD operations.</p>
+          <p class="tech">Java | JDBC | MySQL</p><br>
+          <a href="projects.html#project2" class="btn outline">View Details</a>
+        </div>
+      </article>
+
+      <article class="project-card glass">
+        <div class="project-media"> <img src="assets/images/project3.png" alt="Project 3" /> </div>
+        <div class="project-body">
+          <h4>CI/CD Pipeline Automation</h4>
+          <p style="text-align: justify;">Fully automated build-test-deploy process using Jenkins and Docker containers.</p>
+          <p class="tech">Jenkins | Docker | Kubernetes</p><br>
+          <a href="projects.html#project3" class="btn outline">View Details</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="container section cta-glass">
+    <div class="glass cta">
+      <h3>Like what you see?</h3>
+      <p>Let's build something great together. I am open for internships and full-time opportunities.</p><br>
+      <a href="contact.html" class="btn primary">Contact Me</a>
+    </div>
+  </section>
+</main>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="container footer-inner">
+    <p>© <span id="year"></span> Harshith B R. All rights reserved.</p>
+    <div class="footer-socials">
+      <a href="https://github.com/harshi6410" target="_blank"><i class="fa-brands fa-github"></i></a>
+      <a href="https://linkedin.com/in/harshith-b-r-949a47255" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+      <a href="mailto:harshithbr48@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
